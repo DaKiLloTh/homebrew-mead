@@ -1,9 +1,9 @@
 cask "mead" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.14.0"
-  sha256 arm:   "3208ac8e08ac1bde8f73a1810872834ef5d2b35ee74e34895920802242571ed4",
-         intel: "4884d878f5677f33dd050a4a45217c721d587feb21b49dc3d7b92a9bd2473ed6"
+  version "0.15.0"
+  sha256 arm:   "8a1793a0f6847cb44942224b376f4061016462d2fbfaf036c4f7d7ebf38c657a",
+         intel: "480eb7ef9feb331709dcea1661e7ebb9321d28ca3dfd93a05398c1fcded23eaf"
 
   url "https://github.com/DaKiLloTh/homebrew-mead/releases/download/v#{version}/mead-v#{version}-macos-#{arch}.dmg"
   name "mead"
