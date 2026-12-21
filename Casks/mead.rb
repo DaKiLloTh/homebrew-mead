@@ -33,7 +33,6 @@ cask "mead" do
 
   caveats do
     <<~EOS
-      mead is in beta: expect the odd bug until it reaches a stable 1.0.
       Report problems at https://github.com/DaKiLloTh/mead/issues
 
       Release notes: https://github.com/DaKiLloTh/mead/releases/tag/v#{version}
