@@ -10,11 +10,11 @@ cask "mead" do
   desc "Native Homebrew GUI for macOS"
   homepage "https://getmead.app"
 
-  depends_on macos: :sonoma
+  depends_on macos: :ventura
 
   app "mead.app"
 
-  # mead's release builds are unsigned (no paid Apple Developer ID), so a
+  # mead's release builds are ad-hoc signed but not notarized (no paid Apple Developer ID), so a
   # plain download would get Gatekeeper-quarantined and refuse to launch on
   # first open. Homebrew's own --no-quarantine flag for the official
   # homebrew-cask repo is being retired (see Homebrew/brew#20755) as part of
